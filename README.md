@@ -4,6 +4,7 @@ This gallery is automatically updated with the latest videos from the playlist.
 
 | Thumbnail | Title | Upload Date | Link |
 | :--- | :--- | :--- | :--- |
+| [![L’AI ha dimostrato l’Ipotesi di Riemann (ed è un problema)](downloads/CBOb6FfUiiQ/thumbnail.jpg)](https://www.youtube.com/watch?v=CBOb6FfUiiQ) | L’AI ha dimostrato l’Ipotesi di Riemann (ed è un problema) | 2026-12-04 | [Watch](https://www.youtube.com/watch?v=CBOb6FfUiiQ) |
 | [![Il prodotto che Apple ha paura di vendere](downloads/rNyMc83mspY/thumbnail.jpg)](https://www.youtube.com/watch?v=rNyMc83mspY) | Il prodotto che Apple ha paura di vendere | 2026-11-14 | [Watch](https://www.youtube.com/watch?v=rNyMc83mspY) |
 | [![I nuovi WEARABLE non misurano più il corpo (Ed è qui che inizia il problema)](downloads/JR3DgKy9TiU/thumbnail.jpg)](https://www.youtube.com/watch?v=JR3DgKy9TiU) | I nuovi WEARABLE non misurano più il corpo (Ed è qui che inizia il problema) | 2026-11-01 | [Watch](https://www.youtube.com/watch?v=JR3DgKy9TiU) |
 | [![Google ha un problema con Gemini…](downloads/aYmfT0OblcI/thumbnail.jpg)](https://www.youtube.com/watch?v=aYmfT0OblcI) | Google ha un problema con Gemini… | 2026-10-13 | [Watch](https://www.youtube.com/watch?v=aYmfT0OblcI) |
